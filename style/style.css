@@ -45,21 +45,21 @@ body {
 }
 
 .block-3 {
-  background-color: #f6b93b;
-  color: #1e272e;
-}
-.block-3:hover {
-  background-color: #e58e26;
-  color: #ffffff;
-}
-
-.block-4 {
   background-color: #eb2f06;
   color: #ffffff;
   text-align: center;
 }
-.block-4:hover {
+.block-3:hover {
   background-color: #b71540;
+}
+
+.block-4 {
+  background-color: #f6b93b;
+  color: #1e272e;
+}
+.block-4:hover {
+  background-color: #e58e26;
+  color: #ffffff;
 }
 
 /* Основний білий блок №5 */
@@ -98,7 +98,7 @@ body {
   text-decoration: underline;
 }
 
-/* --- Налаштування таблиці (table.html) --- */
+/* --- Налаштування таблиці (table.html) для варіанта В --- */
 .layout-table {
   width: 100%;
   min-height: 90vh;
@@ -108,10 +108,10 @@ body {
 .layout-table .block-1 { height: 80px; }
 .layout-table .block-2 { width: 20%; }
 .layout-table .block-5 { width: 60%; }
-.layout-table .block-3 { width: 20%; }
-.layout-table .block-4 { height: 70px; }
+.layout-table .block-4 { width: 20%; }
+.layout-table .block-3 { height: 70px; }
 
-/* --- Налаштування блочної сітки (blocks.html) --- */
+/* --- Налаштування блочної сітки (blocks.html) для варіанта В --- */
 .layout-grid {
   display: grid;
   min-height: 90vh;
@@ -119,8 +119,8 @@ body {
   grid-template-rows: 80px 1fr 70px;
   grid-template-areas:
     "b1 b1 b1"
-    "b2 b5 b3"
-    "b2 b4 b4";
+    "b2 b5 b4"
+    "b2 b3 b3";
 }
 
 .layout-grid .block-1 { grid-area: b1; }
