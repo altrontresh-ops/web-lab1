@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f0f2f5;
+  padding: 15px;
+}
+
+/* Загальні стилі для всіх блоків та реакція на курсор */
+.block {
+  padding: 20px;
+  border: 2px solid #2c3e50;
+  transition: all 0.3s ease;
+  vertical-align: top;
+}
+
+.block:hover {
+  transform: scale(1.005);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+/* Індивідуальні стилі та :hover для кожного з 5 блоків */
+.block-1 {
+  background-color: #4a69bd;
+  color: #ffffff;
+  font-weight: bold;
+  text-align: center;
+}
+.block-1:hover {
+  background-color: #1e3799;
+}
+
+.block-2 {
+  background-color: #78e08f;
+  color: #1e272e;
+}
+.block-2:hover {
+  background-color: #38ada9;
+  color: #ffffff;
+}
+
+.block-3 {
+  background-color: #f6b93b;
+  color: #1e272e;
+}
+.block-3:hover {
+  background-color: #e58e26;
+  color: #ffffff;
+}
+
+.block-4 {
+  background-color: #eb2f06;
+  color: #ffffff;
+  text-align: center;
+}
+.block-4:hover {
+  background-color: #b71540;
+}
+
+/* Основний білий блок №5 */
+.block-5 {
+  background-color: #ffffff;
+  color: #2f3640;
+}
+.block-5:hover {
+  background-color: #f8f9fa;
+  border-color: #4a69bd;
+}
+
+/* Оформлення контенту всередині блоку 5 */
+.main-content h1 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: #1e3799;
+}
+
+.main-content p {
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.main-content ul {
+  margin: 0 0 12px 25px;
+}
+
+.main-content li {
+  margin-bottom: 6px;
+}
+
+.accent {
+  color: #eb2f06;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* --- Налаштування таблиці (table.html) --- */
+.layout-table {
+  width: 100%;
+  min-height: 90vh;
+  border-collapse: collapse;
+}
+
+.layout-table .block-1 { height: 80px; }
+.layout-table .block-2 { width: 20%; }
+.layout-table .block-5 { width: 60%; }
+.layout-table .block-3 { width: 20%; }
+.layout-table .block-4 { height: 70px; }
+
+/* --- Налаштування блочної сітки (blocks.html) --- */
+.layout-grid {
+  display: grid;
+  min-height: 90vh;
+  grid-template-columns: 1fr 3fr 1fr;
+  grid-template-rows: 80px 1fr 70px;
+  grid-template-areas:
+    "b1 b1 b1"
+    "b2 b5 b3"
+    "b2 b4 b4";
+}
+
+.layout-grid .block-1 { grid-area: b1; }
+.layout-grid .block-2 { grid-area: b2; }
+.layout-grid .block-3 { grid-area: b3; }
+.layout-grid .block-4 { grid-area: b4; }
+.layout-grid .block-5 { grid-area: b5; }
+
+/* --- Адаптивність для планшетів та смартфонів --- */
+@media (max-width: 768px) {
+  .layout-table,
+  .layout-table tbody,
+  .layout-table tr,
+  .layout-table td {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .layout-grid {
+    display: flex;
+    flex-direction: column;
+  }
+}

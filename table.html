@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №1 — Таблична розмітка</title>
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <table class="layout-table">
+    <tr>
+      <td colspan="3" class="block block-1">Блок 1 (Шапка сайту)</td>
+    </tr>
+    <tr>
+      <td rowspan="2" class="block block-2">Блок 2 (Ліва панель)</td>
+      <td class="block block-5">
+        <div class="main-content">
+          <h1>Основи веб-розробки: HTML та CSS</h1>
+          <p>
+            Мова <b>HTML</b> використовується для структурування вмісту сторінки, тоді як <i>CSS</i> відповідає за її зовнішній вигляд та <span class="accent">адаптивність</span>.
+          </p>
+          <ul>
+            <li>Семантичні теги покращують структуру документа</li>
+            <li>Зовнішні таблиці стилів спрощують підтримку коду</li>
+            <li>Медіа-запити адаптують макет під різні екрани</li>
+          </ul>
+          <p>
+            Наведіть курсор миші на будь-який із блоків сторінки, щоб побачити інтерактивну зміну стилю.
+          </p>
+        </div>
+      </td>
+      <td class="block block-3">Блок 3 (Права панель)</td>
+    </tr>
+    <tr>
+      <td colspan="2" class="block block-4">Блок 4 (Підвал сторінки)</td>
+    </tr>
+  </table>
+</body>
+</html>
