@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфоліо розробника — Лабораторна робота №2</title>
+  <link rel="stylesheet" href="style/lab02.css">
+</head>
+<body class="page">
+  <div class="layout">
+    <header class="header layout__header">
+      <a class="header__logo" href="#top">DevPortfolio</a>
+
+      <nav class="nav header__nav" aria-label="Головна навігація">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link nav__link--active" href="#projects">Проєкти</a></li>
+          <li class="nav__item"><a class="nav__link" href="#stack">Технології</a></li>
+          <li class="nav__item"><a class="nav__link" href="#about">Про мене</a></li>
+          <li class="nav__item"><a class="nav__link" href="#contacts">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="button button--outline" href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        <a class="button button--primary" href="#contacts">Написати</a>
+      </div>
+    </header>
+
+    <aside class="sidebar layout__sidebar" aria-label="Розділи портфоліо">
+      <div class="sidebar__box">
+        <h2 class="sidebar__title">Розділи проєктів</h2>
+        <ul class="sidebar__menu">
+          <li class="sidebar__item"><a class="sidebar__link sidebar__link--current" href="#all">Усі проєкти (8)</a></li>
+          <li class="sidebar__item"><a class="sidebar__link" href="#frontend">Frontend та верстка</a></li>
+          <li class="sidebar__item"><a class="sidebar__link" href="#fullstack">Fullstack-застосунки</a></li>
+          <li class="sidebar__item"><a class="sidebar__link" href="#tools">CLI та утиліти</a></li>
+          <li class="sidebar__item"><a class="sidebar__link" href="#opensource">Open Source</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar__box" id="stack">
+        <h2 class="sidebar__title">Основний стек</h2>
+        <p class="sidebar__text">HTML5, CSS3 (Grid / Flexbox / БЕМ), TypeScript, React, Node.js, Git.</p>
+      </div>
+    </aside>
+
+    <main class="main layout__main" id="projects">
+      <div class="main__intro">
+        <h1 class="main__title">Вибрані проєкти розробника</h1>
+        <p class="main__subtitle">Адаптивні вебзастосунки, інтерфейси та інструменти розробки</p>
+      </div>
+
+      <section class="projects" aria-label="Список проєктів">
+        <article class="card card--featured">
+          <img class="card__image" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='220'><rect width='400' height='220' fill='%231d4ed8'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-size='22'>TaskFlow Dashboard</text></svg>" alt="Прев'ю проєкту TaskFlow Dashboard">
+          <div class="card__body">
+            <h2 class="card__title">TaskFlow Dashboard</h2>
+            <p class="card__text">Канбан-дошка для командної роботи з підтримкою темної теми та збереженням стану.</p>
+            <a class="card__link" href="#project-1">Переглянути проєкт →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card__image" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='220'><rect width='400' height='220' fill='%230f766e'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-size='22'>WeatherPulse App</text></svg>" alt="Прев'ю проєкту WeatherPulse App">
+          <div class="card__body">
+            <h2 class="card__title">WeatherPulse App</h2>
+            <p class="card__text">Погодний віджет із погодинним прогнозом, геолокацією та графіками температури.</p>
+            <a class="card__link" href="#project-2">Переглянути проєкт →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card__image" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='220'><rect width='400' height='220' fill='%234338ca'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-size='22'>CodeNote Markdown</text></svg>" alt="Прев'ю проєкту CodeNote Markdown">
+          <div class="card__body">
+            <h2 class="card__title">CodeNote Markdown</h2>
+            <p class="card__text">Мінімалістичний редактор технічних нотаток із живим попереднім переглядом коду.</p>
+            <a class="card__link" href="#project-3">Переглянути проєкт →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card__image" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='220'><rect width='400' height='220' fill='%23b45309'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-size='22'>ShopGrid UI Kit</text></svg>" alt="Прев'ю проєкту ShopGrid UI Kit">
+          <div class="card__body">
+            <h2 class="card__title">ShopGrid UI Kit</h2>
+            <p class="card__text">Набір доступних компонентів інтернет-магазину на чистому CSS Grid та Flexbox.</p>
+            <a class="card__link" href="#project-4">Переглянути проєкт →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card__image" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='220'><rect width='400' height='220' fill='%230369a1'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-size='22'>API Latency Monitor</text></svg>" alt="Прев'ю проєкту API Latency Monitor">
+          <div class="card__body">
+            <h2 class="card__title">API Latency Monitor</h2>
+            <p class="card__text">Панель моніторингу часу відповіді REST-сервісів із миттєвими сповіщеннями.</p>
+            <a class="card__link" href="#project-5">Переглянути проєкт →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card__image" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='220'><rect width='400' height='220' fill='%236d28d9'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-size='22'>GitBranch Visualizer</text></svg>" alt="Прев'ю проєкту GitBranch Visualizer">
+          <div class="card__body">
+            <h2 class="card__title">GitBranch Visualizer</h2>
+            <p class="card__text">Інтерактивний симулятор команд злиття та розгалуження Git для навчання студентів.</p>
+            <a class="card__link" href="#project-6">Переглянути проєкт →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card__image" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='220'><rect width='400' height='220' fill='%2315803d'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-size='22'>EcoRoute Planner</text></svg>" alt="Прев'ю проєкту EcoRoute Planner">
+          <div class="card__body">
+            <h2 class="card__title">EcoRoute Planner</h2>
+            <p class="card__text">Вебсервіс побудови велосипедних маршрутів містом з урахуванням рельєфу.</p>
+            <a class="card__link" href="#project-7">Переглянути проєкт →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card__image" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='220'><rect width='400' height='220' fill='%23be123c'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-size='22'>ContrastCheck CLI</text></svg>" alt="Прев'ю проєкту ContrastCheck CLI">
+          <div class="card__body">
+            <h2 class="card__title">ContrastCheck CLI</h2>
+            <p class="card__text">Консольна утиліта для автоматичної перевірки контрастності кольорів за стандартом WCAG.</p>
+            <a class="card__link" href="#project-8">Переглянути проєкт →</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer layout__footer" id="contacts">
+      <p class="footer__text">© 2026 Портфоліо розробника. Лабораторна робота №2 (CSS Grid, Flexbox, БЕМ).</p>
+    </footer>
+  </div>
+</body>
+</html>
